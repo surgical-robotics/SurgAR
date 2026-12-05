@@ -1,6 +1,6 @@
 # SARA — Project Page
 
-Project page for SARA, intended for **https://surgical-robotics.github.io/SurgAR/**
+Project page for SARA, intended for **https://surgical-robotics.github.io/SARA/**
 
 ## Content
 
@@ -244,12 +244,12 @@ python3 -m http.server 8000
 
 ## Repository and deployment
 
-Repository: https://github.com/surgical-robotics/SurgAR
+Repository: https://github.com/surgical-robotics/SARA
 
 This `website/` directory is the local Git repository root. Run Git commands here,
 so `index.html`, `static/`, and `.nojekyll` appear at the root of the GitHub repository.
 
-The local `origin` should point to `https://github.com/surgical-robotics/SurgAR.git`.
+The local `origin` should point to `https://github.com/surgical-robotics/SARA.git`.
 Verify with `git remote -v` before pushing.
 
 After committing your changes, publish with:
@@ -267,7 +267,7 @@ git merge origin/main --allow-unrelated-histories
 
 Resolve any conflicts, commit the resolution, and push again. Do not force-push.
 
-In the SurgAR repository, open **Settings → Pages** and change **Source** to
+In the SARA repository, open **Settings → Pages** and change **Source** to
 **GitHub Actions**. The workflow `.github/workflows/pages.yml` runs on pushes to
 `main` and can be started manually from **Actions → Deploy SARA website → Run workflow**.
 Do not also use branch-based publishing with this workflow.
@@ -287,7 +287,7 @@ To validate the artifact locally:
 python3 scripts/build_site.py
 ```
 
-After a successful deployment, visit https://surgical-robotics.github.io/SurgAR/.
+After a successful deployment, visit https://surgical-robotics.github.io/SARA/.
 If deployment times out, inspect the deploy log and GitHub Pages service status;
 the live site may still show the last successful version.
 
